@@ -1,0 +1,16 @@
+C:\Users\murat\source\repos\tucekocaotomasyon\tucekocaotomasyon\bin\Debug\tucekocaotomasyon.exe.config
+C:\Users\murat\source\repos\tucekocaotomasyon\tucekocaotomasyon\bin\Debug\tucekocaotomasyon.exe
+C:\Users\murat\source\repos\tucekocaotomasyon\tucekocaotomasyon\bin\Debug\tucekocaotomasyon.pdb
+C:\Users\murat\source\repos\tucekocaotomasyon\tucekocaotomasyon\bin\Debug\EntityFramework.dll
+C:\Users\murat\source\repos\tucekocaotomasyon\tucekocaotomasyon\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\murat\source\repos\tucekocaotomasyon\tucekocaotomasyon\bin\Debug\EntityFramework.xml
+C:\Users\murat\source\repos\tucekocaotomasyon\tucekocaotomasyon\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\murat\source\repos\tucekocaotomasyon\tucekocaotomasyon\obj\Debug\tucekocaotomasyon.csproj.AssemblyReference.cache
+C:\Users\murat\source\repos\tucekocaotomasyon\tucekocaotomasyon\obj\Debug\tucekocaotomasyon.Form1.resources
+C:\Users\murat\source\repos\tucekocaotomasyon\tucekocaotomasyon\obj\Debug\tucekocaotomasyon.FormMusteriProducts.resources
+C:\Users\murat\source\repos\tucekocaotomasyon\tucekocaotomasyon\obj\Debug\tucekocaotomasyon.Properties.Resources.resources
+C:\Users\murat\source\repos\tucekocaotomasyon\tucekocaotomasyon\obj\Debug\tucekocaotomasyon.csproj.GenerateResource.cache
+C:\Users\murat\source\repos\tucekocaotomasyon\tucekocaotomasyon\obj\Debug\tucekocaotomasyon.csproj.CoreCompileInputs.cache
+C:\Users\murat\source\repos\tucekocaotomasyon\tucekocaotomasyon\obj\Debug\tucekoca.7FF833DE.Up2Date
+C:\Users\murat\source\repos\tucekocaotomasyon\tucekocaotomasyon\obj\Debug\tucekocaotomasyon.exe
+C:\Users\murat\source\repos\tucekocaotomasyon\tucekocaotomasyon\obj\Debug\tucekocaotomasyon.pdb
